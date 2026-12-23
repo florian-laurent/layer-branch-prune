@@ -1,0 +1,5 @@
+# layer-branch-prune (florian-laurent) local ignores
+*.log
+.DS_Store
+*.swo
+tmp/
