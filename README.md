@@ -1,0 +1,1 @@
+Streams merged git branch and Docker layer refs from stdin in constant memory and prints Prometheus gauge metrics for pruning runs.
